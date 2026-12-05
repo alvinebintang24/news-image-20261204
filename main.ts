@@ -1,18 +1,20 @@
 // news-image-20261204: sum up Friday 4 December 2026 in one image.
 //
 // The program copies the front-page image this repository holds to
-// /output/entry.png. The image was composed in code (PIL): a generated
-// globe illustration with no text in it, five flat pictograms drawn in
-// code, and every word on the page rendered programmatically in crisp
-// vector type (AI image generators garble text, so no word on the page
-// comes from a generator).
+// /output/entry.png. The image was composed in code (PIL, compose15.py):
+// a generated flat world-map illustration with no text in it, numbered
+// pins drawn in code for each story's location, and every word on the
+// page rendered programmatically in crisp vector type (AI image
+// generators garble text, so no word on the page comes from a generator).
 //
-// Stories on the page (all first reported / happening 4 Dec 2026):
-//   - Kyiv observes a day of mourning for 13 killed in 2-3 Dec strikes
-//   - Italy's nationwide general strike halts trains, planes, schools
-//   - Ex-NSA chief John Bolton faces sentencing in Greenbelt, Maryland
-//   - VP Sara Duterte takes the stand at her Senate impeachment trial
-//   - India's central bank announces its December rate decision
+// The page is a full front page of fifteen stories, all first reported
+// or happening on Friday 4 December 2026: Kyiv's day of mourning, the
+// RBI rate hike to 6.00%, Italy's general strike, Bolton's sentencing,
+// Duterte's testimony, Kim Jong Un's return from China, the India
+// Biennale opening, Sydney's 41.7-degree heatwave, the US payrolls
+// miss, the Kospi round trip, the AI-stock slide, the chess world
+// title match, the Kampala tribute to Chameleone, the Mercosur summit
+// in Montevideo, and Gambia's election eve.
 //
 // No network, no randomness, no environment reads: two runs write the
 // same bytes.
